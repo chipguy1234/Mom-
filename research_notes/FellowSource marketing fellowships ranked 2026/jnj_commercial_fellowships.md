@@ -123,4 +123,91 @@ Five of the 13 seats sit inside a US brand marketing team (four in oncology at H
 - Whether SIA is a US-only organisation: not published.
 - Prior-year J&J brochures: the 2024 brochure exists in search results but returned HTTP 404, so the track history above rests on the current brochure and one 2022-cycle listing.
 
+## 2. Sponsorship: preceptors, executive sponsors, programme size and history
+
+### Takeaway
+
+Sponsorship is senior and long-standing: a Vice President is executive sponsor, the 11-member steering committee has three Vice Presidents, four Senior Directors and two sales leaders, and J&J has recruited RPIF fellows since 1998 and has 51 today. Day-to-day preceptors range from Group Product Director (Caplyta, and two of the four oncology seats) down to Associate Director (all three PECS seats), and one Director precepts every SIA fellow.
+
+### Cited Findings
+
+- **Brochure**: the "Message to Prospective Fellows" is signed by the Chief Operations Officer, North America, J&J Innovative Medicine. [Brochure p. 7](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: the leadership team is an Executive Sponsor who is Vice President, Patient Engagement and Customer Solutions (PECS); a Program Manager; a "Leader, early-in-career"; and two Program Advisors who both carry the RUCIF credential (Rutgers University Certified Industry Fellow, meaning they are RPIF alumni). [Brochure p. 9](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: the Steering Committee has 11 members, by title: the Executive Sponsor (Vice President, PECS); Vice President, Medical Affairs Strategy & Execution, Oncology; Vice President, Portfolio, Innovation & Commercial Strategy (PICS) - GCSO; Senior Director, Neuroscience Value, Access & Pricing; Senior Director, Enterprise Risk Management; Senior Director, Commercial Insights & Strategy, Immunology; Senior Director, Science Affairs Medical Information; Group Product Director, Outpatient Community Expansion; Group Product Director, Customer Marketing, Oncology Portfolio Strategy & Execution (an alumna); National Sales Director, Immunology; District Manager, Oncology Solid Tumor (an alumnus). [Brochure p. 10](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (preceptor seniority by position, titles only)**: US Oncology Brand Marketing: two Product Directors and two Group Product Directors. Caplyta: one Group Product Director. PECS Pharmacy Solutions Marketing: two Associate Directors. ATC: one Associate Director. SIA: one Director for all three tracks. GCSO: two Directors. [Brochure pp. 14-16, 18, 20-21](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: the oncology and Caplyta pages promise "executive sponsors" and "PharmD management" but do not say who they are or what level they hold. [Brochure pp. 16-17](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: fellows run the programme's own structures: three second-year co-chief fellows (one of them from PECS Pharmacy Solutions Marketing) who lead a "Fellowship Showcase and Leadership Spotlight series", and six committees (Recruitment, FIND, Midyear, Marketing, Social, Outreach). The Outreach committee is to "Establish opportunities for mentorship of the current fellows with senior alumni of the RPIF program". [Brochure pp. 11-12](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: "We have been partnering for over 25 years. The first RPIF/J&J PharmD fellow was recruited in 1998." J&J also has a Pharmacist Network employee resource group. [Brochure p. 43](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (conflict)**: the FAQ says the 2027-2028 cohort "will include 32 Fellows", but the seats printed in the two position lists sum to 31 (15 commercial plus 16 medical, regulatory and clinical). [Brochure pp. 13, 23, 43](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (my tally)**: 51 current J&J fellows: 27 second-years and 24 first-years. Commercial tracks hold 26 of them (16 second-years, 10 first-years). The tracks of the nine in-scope positions hold 17: oncology brand marketing 9, SIA 4, PECS Pharmacy Solutions Marketing 2, GCSO 2, Caplyta 0, ATC 0. Fellows in marketing-titled tracks number 12 (9 oncology brand, 2 PECS Pharmacy Solutions Marketing, 1 US Lifecycle Brand Marketing). [Brochure pp. 11, 14-22, 24-39](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (my tally)**: J&J is offering 15 commercial seats this cycle against 10 commercial first-years recruited last cycle, and 31 or 32 seats in total against 24 first-years. [Brochure pp. 13, 23, 43](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: RPIF began in 1984, "expanded to now include 26 companies" with "almost 300 Fellows", and "Well over 1,900 Post-Doctoral Fellows have completed the RPIF Program". All fellows meet monthly for Professional Development Days. [Brochure p. 45](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Other source (conflict on RPIF size)**: the RPIF FAQ says "There are over 300 Rutgers University Pharmaceutical Industry fellows this year" and refers to "almost 30" partner companies; a search excerpt of the RPIF site says "about 350 Fellowships in partnership with 27" companies. [RPIF FAQ](https://pharmafellows.rutgers.edu/faqs), [RPIF home page](https://pharmafellows.rutgers.edu/)
+
+### Inferences
+
+- With about 51 of RPIF's roughly 300 fellows, J&J alone accounts for about one in six RPIF fellows, so a J&J fellow has an unusually large in-house peer group as well as the Rutgers network.
+- The executive sponsor comes from PECS (patient services), not from a brand franchise. The PECS seats therefore have the shortest line to the programme's sponsor, while the brand seats have preceptors (Product Directors and Group Product Directors) who are the people who hire Product Managers.
+- By preceptor title, Caplyta has the most senior brand-marketing preceptor for a single fellow. The PECS seats have the most junior preceptors of the nine. The SIA Director has four fellows now and would again have four in 2027-28 (one continuing plus three new), which is the thinnest preceptor attention on paper.
+- Two steering-committee members are sales leaders, one of them an alumnus who is now a District Manager. That is the only printed sign that fellows can reach field sales leadership through this programme.
+- The jump in commercial intake from 10 to 15 seats shows J&J is expanding its PharmD commercial pipeline. It also means more graduates looking for J&J commercial roles in mid-2029 than in 2028.
+
+### Gaps
+
+- Who the oncology and Caplyta "executive sponsors" are, and how often fellows meet them: not published.
+- Whether fellows get a formal mentor other than the preceptor: published only for ATC.
+- The cohort-size conflict (31 printed seats against 32 in the FAQ) is unresolved; one seat may belong to a track not shown in the lists.
+- Preceptor turnover and the share of preceptors who are former fellows: not published. I found five J&J staff printed with the RUCIF credential, but the credential dates from 2023, so older alumni among preceptors may not show it.
+
+## 3. Outcomes: what is printed and public about past commercial fellows
+
+### Takeaway
+
+The brochure prints alumni names by current function and class year, with no job titles, no track of origin and no conversion rate. My tally of those lists shows very high early retention in commercial functions (40 of 49 listed alumni from the classes of 2024 to 2026 are at J&J) falling to 14 of 35 for the classes of 2019 to 2023, and the most senior commercial alumni titles printed anywhere are Group Product Director (class of 2013) and District Manager (class of 2018).
+
+### Cited Findings
+
+- **Brochure**: the page "RPIF Fellowship Alumni Working at J&J" says "Over 100 Alumni fill positions across an array of departments". My tally is 108 names: Medical Affairs 30, Marketing 29, Commercial 23, Research & Development 11, Sales & Sales Training 7, Business Development 4, Regulatory 2, Pharmacovigilance 2. [Brochure p. 41](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: the pages "J&J/RPIF Fellowship Alumni Working Externally" say "Over 100 Alumni fill positions across an array of functions". My tally is 131 names: Medical Affairs 52, Commercial 40, Regulatory Affairs 15, Pharmacovigilance 8, Consulting 7, Research & Development 6, Clinical Pharmacy 3. [Brochure pp. 42-43](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (my tally by class year)**. "Commercial-type" at J&J means the Marketing, Commercial, Business Development and Sales & Sales Training lists; outside J&J it means the Commercial and Consulting lists. Source for the whole table: [Brochure pp. 41-43](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf).
+
+| Class year | Commercial-type, listed at J&J | Commercial-type, listed outside J&J | All functions, at J&J | All functions, outside J&J |
+|---|---|---|---|---|
+| 2026 | 13 | 1 | 22 | 3 |
+| 2025 | 15 | 5 | 21 | 6 |
+| 2024 | 12 | 3 | 20 | 4 |
+| 2023 | 4 | 4 | 6 | 10 |
+| 2022 | 3 | 5 | 6 | 12 |
+| 2021 | 2 | 3 | 5 | 9 |
+| 2020 | 3 | 4 | 6 | 7 |
+| 2019 | 2 | 5 | 2 | 10 |
+| 2018 | 5 | 1 | 8 | 6 |
+| 2017 | 1 | 2 | 1 | 3 |
+| 2016 and earlier | 3 | 14 | 11 | 61 |
+| Total | 63 | 47 | 108 | 131 |
+
+- **Brochure (my tally)**: the 29 alumni under "Marketing" at J&J are from the classes of 2013 (1), 2017 (1), 2019 (2), 2020 (2), 2021 (1), 2022 (2), 2023 (4), 2024 (5), 2025 (7) and 2026 (4). The 7 under "Sales & Sales Training" are from 2018 (1), 2020 (1), 2021 (1), 2024 (1) and 2026 (3). [Brochure p. 41](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: job titles are printed for only five alumni, all current J&J staff shown elsewhere in the brochure with the RUCIF credential: a Group Product Director, Customer Marketing, Oncology Portfolio Strategy & Execution (class of 2013); a District Manager, Oncology Solid Tumor (class of 2018); a Director, Strategy & Execution Lead in Global Medical Affairs oncology (class year ambiguous); an Associate Director, Specialty Compliance (class of 2020); and an Executive Director, Global Regulatory Affairs, Oncology (class of 2003). [Brochure pp. 9-10, 32, 35, 40-41](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: one of two testimonials is from the Group Product Director, whose fellowship was in "Commercial Insights and Strategy": "In this fellowship I worked on multiple projects related to launching a new drug and received exciting exposure to different functional areas in the company." [Brochure p. 40](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure**: the function headings are loose. The Group Product Director in customer marketing is filed under "Business Development", and the Global Medical Affairs Director appears to be filed under "Commercial". [Brochure pp. 10, 32, 41](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Brochure (RPIF-wide, not J&J-specific)**: "Well over 1,900 alumni hold prominent positions at many leading companies, including VP and C-suite levels." [Brochure p. 46](https://pharmafellows.rutgers.edu/wp-content/uploads/brochures/JNJ_RPIF_Recruitment_Brochure_2027-2028_compressed.pdf)
+- **Other source (RPIF-wide)**: the RPIF FAQ says "nearly all program alumni are currently employed in the pharmaceutical industry" and that many fellows accept positions with their fellowship company. [RPIF FAQ](https://pharmafellows.rutgers.edu/faqs)
+
+### Inferences
+
+- Early retention looks very high. For the classes of 2024 to 2026 together, 40 of 49 commercial-type alumni (82%) and 63 of 76 alumni of all functions (83%) are listed at J&J. For the class of 2026 alone it is 13 of 14 and 22 of 25.
+- Retention looks much lower a few years out. For the classes of 2019 to 2023, 14 of 35 commercial-type alumni (40%) and 25 of 73 of all functions (34%) are listed at J&J. The lists cannot separate two explanations: J&J converts most fellows and then loses about half within three to seven years, or conversion rates were lower in those years.
+- The recent-class totals (24, 27 and 25 names) match J&J's current class sizes (27 and 24), which suggests the lists are close to complete for recent classes. Three caveats remain. The in-house page is titled "RPIF Fellowship Alumni", so it may include people who trained at other RPIF sponsors. The function is the current one, not the fellowship track. Both lists say only "Over 100", so older classes are probably incomplete.
+- The marketing alumni base inside J&J is young: 16 of the 29 "Marketing" names are from the last three classes and only two predate 2019. A new fellow will find many peers two to five years ahead and few marketing alumni at director level or above.
+- Three of the class of 2026 are in Sales & Sales Training, which suggests some fellows take a field sales role straight after the fellowship. That is a common step for marketers at J&J (see section 5) and partly offsets the absence of a printed sales rotation.
+- The highest commercial titles printed are one level below Vice President after 13 years (Group Product Director) and first-line sales manager after 8 years (District Manager). The brochure shows no J&J commercial Vice President who came through the fellowship, although the absence of a printed example does not prove there is none.
+- None of these figures is specific to a track. Nothing printed lets an analyst say that oncology brand marketing fellows convert more often than PECS or SIA fellows.
+
+### Gaps
+
+- Roles and titles taken immediately after the fellowship, and conversion rates by track: not published.
+- Alumni positions three to ten years later: I found no reliable sources beyond the brochure's name lists. The planned searches for independent alumni data were not run because the shared search budget ran out, and one earlier search returned no alumni data.
+- Outcomes for the two new tracks (Caplyta, ATC): none exist yet.
+- The RPIF alumni page returned HTTP 404, so no Rutgers-published outcome statistics were available.
+
 <!-- APPEND-MARKER -->
